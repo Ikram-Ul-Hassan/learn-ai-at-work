@@ -11,14 +11,16 @@ Rosa, "90 days" was most likely a guess. The AI had not seen our policy, so it g
 
 My scores by part of the round: case 1: 2/4, case 2: 3/4, case 3: 3/4, single questions: 7/8. Total: 15/20 (75 percent). Most of my mistakes came from the difficult language, not from weak understanding of the concepts. The round showed no scores by exam domain. I will solve more sample questions.
 
+The scores in this table come from the 17 practice questions of Step 01 (30 December 2026), not from the Check yourself round. Total: 10/17 (59 percent). My answers are in `work/field-notes.md`, row 34.
+
 | Exam domain | My score | Sections I will re-read (any domain under 70 percent) |
 | --- | --- | --- |
-| 1. Task definition and prompting | Not shown | |
-| 2. Output evaluation and quality control | Not shown | |
-| 3. Capability, model and context selection | Not shown | |
-| 4. Workflow design and integration | Not shown | |
-| 5. Configuration and knowledge management | Not shown | |
-| 6. Responsible use, data protection and governance | Not shown | |
+| 1. Task definition and prompting | 2/2 (100 percent) | |
+| 2. Output evaluation and quality control | 0/3 (0 percent) | [0.1.1 The machine](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/the-machine/), [0.1.3 From predictor to worker](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/from-predictor-to-worker/) |
+| 3. Capability, model and context selection | 8/12 (67 percent) | [0.1.1 The machine](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/the-machine/), [0.1.4 What it can and can't do](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/capabilities-and-limitations/), [0.1.5 Choose a model in your app](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/both-ai-vendors/) |
+| 4. Workflow design and integration | No questions | |
+| 5. Configuration and knowledge management | No questions | |
+| 6. Responsible use, data protection and governance | No questions | |
 
 ## Reflection
 

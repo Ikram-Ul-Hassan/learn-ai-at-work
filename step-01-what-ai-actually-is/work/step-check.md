@@ -1,6 +1,6 @@
 # Checker report: step check of step-01-what-ai-actually-is
 
-Made by `the work-checker skill (scripts/check.py)` on 2026-12-30 08:46. It is a fixed set of rules, with no AI in it: the same files always give the same report. Don't edit this file; run the checker again instead.
+Made by `the work-checker skill (scripts/check.py)` on 2026-12-30 16:23. It is a fixed set of rules, with no AI in it: the same files always give the same report. Don't edit this file; run the checker again instead.
 
 **Inputs:** `step-01-what-ai-actually-is/README.md`: its What you will make list; every Markdown file in `step-01-what-ai-actually-is`
 
@@ -35,6 +35,9 @@ None found.
 
 **Checker reports**
 
-None in this step's folder.
+| Report | Unedited? |
+| --- | --- |
+| `step-01-what-ai-actually-is/work/step-check.md` | yes |
+| ↳ 1 exception(s) | each must be looked into and logged |
 
-Seal (lets `stepcheck` confirm this report is unedited): e3bd4982d1f0a9fc
+Seal (lets `stepcheck` confirm this report is unedited): a26204eab62c686b
