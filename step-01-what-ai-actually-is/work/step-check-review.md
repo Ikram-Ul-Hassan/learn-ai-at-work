@@ -59,18 +59,4 @@ The code found all three files, and a route, hours, scores and three Reflection 
 - [ ] Reflection, three answers: evidence found (lines 27 to 29).
 - [ ] Committed and pushed: the earlier work is ("step-01: where answers come from" and "step-01: add practice questions score"). The new `NOTES.md` scores and these two checker files are not yet. You do this in GitHub Desktop.
 
-### Spelling
 
-None found. I looked at every word in `NOTES.md`, `work/field-notes.md` and `work/model-choices.md` that does not appear in the bootcamp's own files, and saw no misspelled word.
-
-## 3. Not checked
-
-- The answers in your incognito chats and project threads. I saw only what you pasted.
-- The State Bank of Pakistan page in row 18. I did not open it.
-- Your Tokenizer counts in rows 1 and 2, apart from the words and characters.
-
-## 4. Your decisions
-
-- [ ] Whether the practice-question scores are enough for the exam-domain table.
-- [ ] Which of the leads above to fix, and in what words.
-- [ ] Whether the step is ready to commit.
